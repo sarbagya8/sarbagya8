@@ -100,7 +100,7 @@ Beyond building projects, I enjoy creating spaces where other students can learn
 
 Through **IMIDR** and the **CCRC Scientific Circle**, I've organized and led STEM-focused events, community initiatives, workshops, and competitions.
 
-* 🏆 **CCRC Fest 2.0** — Helped lead a large-scale STEM event involving **2,000+ students**
+* 🏆 **CCRC Fest 2.0** — Helped lead a large-scale event involving **2,000+ students**
 * 🔬 **Robotics Component Workshop** — Organized a hands-on workshop for **180+ participants**
 * 🧠 **Intercollege Science Quiz Competition** — Organized a competition with **55+ participants**
 * ⚛️ **Physics Olympiad Camp** — Organized and supported preparation activities for students interested in Olympiad-level physics
