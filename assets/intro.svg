@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="92" viewBox="0 0 960 92">
+<style>text{font: bold 41.52px monospace;fill:#58a6ff}g{opacity:0}
+@keyframes show{0%,32%{opacity:1}32.1%,100%{opacity:0}}
+@keyframes reveal{0%{width:0}10%,26%{width:var(--w)}32%,100%{width:0}}
+@keyframes blink{50%{opacity:0}}
+@media(prefers-reduced-motion:no-preference){g{animation:show 12s linear infinite}rect{animation:reveal 12s infinite}tspan{animation:blink .8s steps(1) infinite}}
+@media(prefers-reduced-motion:reduce){g:first-of-type{opacity:1}}
+</style><clipPath id="line0"><rect x="243" width="475" height="92" style="--w:475px;animation-delay:-1.4000000000000004s;animation-timing-function:steps(19)"/></clipPath><g style="animation-delay:-1.4000000000000004s" clip-path="url(#line0)"><text x="243" y="60">Hey, I’m Sarbagya!<tspan fill="#bb91ff">_</tspan></text></g>
+<clipPath id="line1"><rect x="143" width="675" height="92" style="--w:675px;animation-delay:-9.4s;animation-timing-function:steps(27)"/></clipPath><g style="animation-delay:-9.4s" clip-path="url(#line1)"><text x="143" y="60">Hardware × Software × STEM<tspan fill="#bb91ff">_</tspan></text></g>
+<clipPath id="line2"><rect x="155" width="650" height="92" style="--w:650px;animation-delay:-5.4s;animation-timing-function:steps(26)"/></clipPath><g style="animation-delay:-5.4s" clip-path="url(#line2)"><text x="155" y="60">Building Moraine in Nepal<tspan fill="#bb91ff">_</tspan></text></g>
+</svg>

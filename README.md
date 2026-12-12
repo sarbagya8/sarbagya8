@@ -1,132 +1,88 @@
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=32&duration=3200&pause=1400&color=2F81F7&center=true&vCenter=true&width=800&height=75&lines=Hey%2C+I'm+Sarbagya+%F0%9F%91%8B;Builder+from+Nepal+%F0%9F%87%B3%F0%9F%87%B5;Hardware+%C3%97+Software+%C3%97+STEM"
-    alt="Hey, I'm Sarbagya"
-  />
-</p>
-
-<p align="center">
+  <img src="./assets/intro.svg" width="100%" alt="Hey, I’m Sarbagya! Hardware × Software × STEM. Building Moraine in Nepal.">
+  <br>
   <strong>Building ideas into things that actually work.</strong>
   <br>
-  Hardware, embedded systems, software, and connected technologies.
+  <a href="https://sarbagya.me/">Sarbagya Acharya</a> &nbsp; · &nbsp; Student in Nepal 🇳🇵 &nbsp; · &nbsp; Founder of <a href="https://imidr.com/team/founder">IMIDR</a>
 </p>
 
----
-
-## 👋 About Me
-
-I'm a student and builder from Nepal who enjoys learning by making things.
-
-Most of what I work on sits between hardware and software. I like building embedded systems, experimenting with communication technologies, creating full-stack applications, and connecting different pieces into something useful.
-
-I'm also the founder of **IMIDR**, a student-led initiative focused on innovation, research, and hands-on STEM.
-
-> **I learn by building.**
-
----
-
-## ⚡ Tech Stack
-
-### Languages
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-</p>
-
-### Web & Backend
-
-<p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Supabase-181818?style=flat-square&logo=supabase&logoColor=3ECF8A"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
-</p>
-
-### Hardware & Embedded
-
-<p>
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white"/>
-  <img src="https://img.shields.io/badge/BLE-0082FC?style=flat-square&logo=bluetooth&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LoRa-00AEEF?style=flat-square&logoColor=white"/>
-</p>
-
-### Tools
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white"/>
-</p>
-
----
-
-## 🔧 What I Build
-
-🔩 **Hardware & Embedded Systems**
-ESP32 projects, sensors, electronics, embedded programming, and physical prototypes.
-
-💻 **Software**
-Full-stack applications, backend systems, dashboards, and practical tools.
-
-📡 **Connected Systems**
-BLE, LoRa, IoT, telemetry, and communication between devices and software.
-
-🧪 **STEM & Research**
-Engineering projects, experimentation, problem solving, and exploring ideas with real-world potential.
-
----
-
-## 🏔️ Currently Building
-
-### Moraine
-
-An emergency communication and tracking system I'm developing for trekkers and people exploring remote environments.
-
-Moraine brings together an ESP32-based device, sensors, BLE communication, real-time telemetry, and a web platform.
-
-**ESP32 · BLE · Sensors · Next.js · TypeScript · Supabase · PostgreSQL · Vercel**
-
----
-
-## 🚀 Leadership & Events
-
-Beyond building projects, I enjoy creating spaces where other students can learn, experiment, and build too.
-
-Through **IMIDR** and the **CCRC Scientific Circle**, I've organized and led STEM-focused events, community initiatives, workshops, and competitions.
-
-* 🏆 **CCRC Fest 2.0** — Helped lead a large-scale event involving **2,000+ students**
-* 🔬 **Robotics Component Workshop** — Organized a hands-on workshop for **180+ participants**
-* 🧠 **Intercollege Science Quiz Competition** — Organized a competition with **55+ participants**
-* ⚛️ **Physics Olympiad Camp** — Organized and supported preparation activities for students interested in Olympiad-level physics
-* 🤝 **Donation Drive — Srijansil Children Welfare** — Organized a donation drive and distributed care packages to **20+ children** at an orphanage
-* 🧪 **STEM Events & Competitions** — Helped organize **7+ STEM-focused events**, including workshops, Olympiad camps, quizzes, and competitions
-
-> **Build for yourself. Build for others.**
-
----
-
-## 🌐 Find Me
+<p align="center"><img src="./assets/workbench.svg" width="100%" alt="Pixel-art workbench at sunset with code on one screen, a live Moraine signal on the other and an orange cat beside the electronics."></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sarbagya-acharya/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="https://imidr.com/team/founder">
-    <img src="https://img.shields.io/badge/IMIDR-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="IMIDR"/>
-  </a>
+  <a href="https://sarbagya.me/"><img src="./assets/portfolio.svg" alt="sarbagya.me" height="38"></a>
+  <a href="https://www.linkedin.com/in/sarbagya-acharya/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="38"></a>
+  <a href="https://imidr.com/team/founder"><img src="./assets/imidr.svg" alt="IMIDR" height="38"></a>
+  <a href="https://github.com/sarbagya8"><img src="./assets/github.svg" alt="GitHub" height="38"></a>
 </p>
 
----
+<h2>👋 About me</h2>
+
+<p>I learn by building. I like following a signal all the way from a sensor on my desk to a dashboard on someone’s phone. Along the way, I work with microcontrollers, wireless communication and full-stack web apps.</p>
+
+<p>I founded <a href="https://imidr.com/team/founder"><strong>IMIDR</strong></a> to give students a place to explore ideas through research, experiments and hands-on STEM projects.</p>
+
+<h2>🚀 Featured projects</h2>
+
+<h3>🏔️ <a href="https://sarbagya.me/projects/moraine/">Moraine</a> · Trekker safety</h3>
+
+<p>I’m building an ESP32 wearable that sends sensor readings and SOS alerts to a trekker’s phone over Bluetooth. The phone adds GPS coordinates so responders can see the trekker’s location and readings on a shared dashboard.</p>
+
+<p><code>ESP32</code> → <code>BLE</code> → <code>Phone + GPS</code> → <code>Next.js</code> → <code>Supabase</code></p>
+
+<p><a href="https://project-moraine.vercel.app/"><strong>Open the demo</strong></a> &nbsp; · &nbsp; <a href="https://github.com/sarbagya8/Project_Moraine">Source code</a></p>
+
+<h3>🪐 <a href="https://sarbagya.me/projects/alterecho/">AlterEcho</a> · Planetary terrain atlas</h3>
+
+<p>Where on Earth does the terrain resemble Jezero Crater on Mars? For the <strong>2026 NASA Space Apps Challenge</strong>, our team built an atlas that compares sites on Earth with terrain on Mars and the Moon. I worked on the atlas code and the data behind the comparisons.</p>
+
+<p>We compare slope and relative elevation across equally sized areas on a 60 m grid. You can pick a reference site and explore where the landscapes differ.</p>
+
+<p><a href="https://www.alterecho.earth/"><strong>Explore the atlas</strong></a> &nbsp; · &nbsp; <a href="https://github.com/AlterEchoLabs/AlterEcho">Source code</a></p>
+
+<h2>🛠️ Languages &amp; tools</h2>
 
 <p align="center">
-  <strong>Build · Experiment · Learn · Repeat</strong>
-  <br><br>
-  🇳🇵 Building from Nepal
+  <strong>Programming languages</strong><br><br>
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts" alt="Python, C++, JavaScript, TypeScript">
 </p>
+
+<p align="center">
+  <strong>Web &amp; backend</strong><br><br>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs" alt="React, Next.js, Tailwind CSS, Node.js">
+</p>
+
+<p align="center">
+  <strong>Database &amp; deployment</strong><br><br>
+  <img src="https://skillicons.dev/icons?i=supabase,postgres,vercel" alt="Supabase, PostgreSQL, Vercel">
+</p>
+
+<p align="center">
+  <strong>Tools &amp; embedded systems</strong><br><br>
+  <img src="https://skillicons.dev/icons?i=git,vscode,arduino" alt="Git, VS Code, Arduino"><br>
+  <code>ESP32</code> &nbsp; <code>BLE</code> &nbsp; <code>LoRa</code> &nbsp; <code>IoT</code>
+</p>
+
+<p align="center"><img src="./assets/rover.svg" width="100%" alt="A little pixel robot rolling along a trail of lights"></p>
+
+<h2>🔬 STEM &amp; community</h2>
+
+<p>Through <strong>IMIDR</strong> and the <strong>CCRC Scientific Circle</strong>, I’ve helped organize <strong>7+ STEM events</strong>.</p>
+
+<ul>
+  <li>🏆 Helped lead <strong>CCRC Fest 2.0</strong> with <strong>2,000+ students</strong>.</li>
+  <li>🤖 Organized a <strong>Robotics Component Workshop</strong> for <strong>180+ participants</strong>.</li>
+  <li>🧠 Organized an <strong>Intercollege Science Quiz</strong> for <strong>55+ participants</strong>.</li>
+  <li>⚛️ Helped students prepare for the Physics Olympiad at a training camp.</li>
+  <li>🤝 Organized a donation drive and delivered care packages to <strong>20+ children</strong> at Srijansil Children Welfare.</li>
+</ul>
+
+<h2>🔗 Connect with me</h2>
+
+<p align="center">
+  <a href="https://sarbagya.me/"><img src="./assets/portfolio.svg" alt="sarbagya.me" height="38"></a>
+  <a href="https://www.linkedin.com/in/sarbagya-acharya/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="38"></a>
+  <a href="https://imidr.com/team/founder"><img src="./assets/imidr.svg" alt="IMIDR" height="38"></a>
+  <a href="https://github.com/sarbagya8"><img src="./assets/github.svg" alt="GitHub" height="38"></a>
+</p>
+
+<p align="center"><em>Build for yourself. Build for others.</em></p>
