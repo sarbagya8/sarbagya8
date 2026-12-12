@@ -12,7 +12,6 @@
   <a href="https://sarbagya.me/"><img src="./assets/portfolio.svg" alt="sarbagya.me" height="38"></a>
   <a href="https://www.linkedin.com/in/sarbagya-acharya/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="38"></a>
   <a href="https://imidr.com/team/founder"><img src="./assets/imidr.svg" alt="IMIDR" height="38"></a>
-  <a href="https://github.com/sarbagya8"><img src="./assets/github.svg" alt="GitHub" height="38"></a>
 </p>
 
 <h2>👋 About me</h2>
@@ -82,7 +81,6 @@
   <a href="https://sarbagya.me/"><img src="./assets/portfolio.svg" alt="sarbagya.me" height="38"></a>
   <a href="https://www.linkedin.com/in/sarbagya-acharya/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="38"></a>
   <a href="https://imidr.com/team/founder"><img src="./assets/imidr.svg" alt="IMIDR" height="38"></a>
-  <a href="https://github.com/sarbagya8"><img src="./assets/github.svg" alt="GitHub" height="38"></a>
 </p>
 
 <p align="center"><em>Build for yourself. Build for others.</em></p>
